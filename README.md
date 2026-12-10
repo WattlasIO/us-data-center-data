@@ -2,6 +2,7 @@
 
 **License:** CC BY 4.0 (`https://creativecommons.org/licenses/by/4.0/`)
 **Source:** [Wattlas](https://wattlas.io) (`https://wattlas.io/reports/`)
+**Bundle DOI (2026-12):** `https://doi.org/10.5281/zenodo.25074367` (Concept: `10.5281/zenodo.25074366`)
 **Existing County Moratorium DOI:** `https://doi.org/10.5281/zenodo.24913843`
 
 ## What is included (Aggregate-Only Open Data)

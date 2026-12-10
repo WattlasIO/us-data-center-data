@@ -17,3 +17,4 @@ references:
     authors:
       - name: Wattlas
 # After minting the second Zenodo DOI, add: doi: "10.5281/zenodo.NNNNNNN" at top level.
+doi: 10.5281/zenodo.25074367
