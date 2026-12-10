@@ -1,0 +1,19 @@
+name,county,state,stage,stated_mw,physical_signal,physical_ceiling_mw,stated_to_ceiling_ratio,wattlas_url
+Project Spade Campus,Montgomery County,MO,announced,1200,generators,25,48.9,https://wattlas.io/projects/project-spade-campus-new-florence-mo/
+Joule Energy and Data Center Campus,Millard County,UT,site_permit,4000,generators,130,30.8,https://wattlas.io/projects/joule-energy-and-data-center-campus-mccornick-ut/
+Google Kansas City Data Center (Hunt Midwest Business Center),Clay County,MO,operating,700,footprint,26,26.5,https://wattlas.io/projects/google-kansas-city-data-center-hunt-midwest-business-center-mo/
+Blockfusion Niagara Falls,Niagara County,NY,announced,300,sqft,20,15.2,https://wattlas.io/projects/blockfusion-niagara-falls-ny/
+T5@ATL III,Douglas County,GA,site_permit,300,generators,24,12.4,https://wattlas.io/projects/t5-atl-iii-atlanta-ga/
+Core Scientific Hunt County / Quinlan Campus (GVT-1 / Telios),Hunt County,TX,site_permit,285,acres,37,7.8,https://wattlas.io/projects/core-scientific-hunt-county-quinlan-campus-gvt-1-telios-tx/
+Hansen Farm Data Center,Prince William County,VA,construction,910,acres,120,7.8,https://wattlas.io/projects/hansen-farm-data-center-wellington-va/
+Hyper - Childress,Childress County,TX,site_permit,1000,acres,150,6.8,https://wattlas.io/projects/hyper-childress-tx/
+Gemini Data Center Sioux Falls,Minnehaha County,SD,announced,500,footprint,78,6.4,https://wattlas.io/projects/gemini-data-center-sioux-falls-sd/
+Argo Data Center,Dickens County,TX,site_permit,800,footprint,140,5.9,https://wattlas.io/projects/argo-data-center-afton-tx/
+Wildwood Data Center,Jasper County,MO,site_permit,200,acres,36,5.5,https://wattlas.io/projects/wildwood-data-center-joplin-mo/
+Google Pine Island Campus,Goodhue County,MN,site_permit,780,sqft,150,5.2,https://wattlas.io/projects/google-pine-island-campus-mn/
+Stargate Milam County (Orion),Milam County,TX,construction,1200,sqft,270,4.4,https://wattlas.io/projects/stargate-milam-county-orion-burlington-tx/
+Sterling Data Center (Menlo Digital),Loudoun County,VA,announced,144,footprint,34,4.3,https://wattlas.io/projects/sterling-data-center-menlo-digital-ashburn-va/
+Remington Site Data Center,Herkimer County,NY,announced,400,footprint,100,4,https://wattlas.io/projects/remington-site-data-center-ilion-ny/
+CMH01 Holdings LP,Clark County,OH,site_permit,150,sqft,40,3.8,https://wattlas.io/projects/cmh01-holdings-lp-springfield-oh/
+GigaPop Red Oak,Ellis County,TX,zoning_approved,540,sqft,140,3.7,https://wattlas.io/projects/gigapop-red-oak-tx/
+Hanover Technology Park,,VA,zoning_approved,2400,acres,700,3.4,https://wattlas.io/projects/hanover-technology-park-ashland-va/

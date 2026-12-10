@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+type: dataset
+title: "Wattlas US data center open data, 2026-12 bundle"
+authors:
+  - name: Wattlas
+url: "https://wattlas.io"
+repository-code: "https://github.com/WattlasIO/us-data-center-data"
+license: CC-BY-4.0
+date-released: "2026-12-09"
+version: "2026-12"
+keywords: [data centers, moratoria, power, permits, United States]
+references:
+  - type: dataset
+    title: "Wattlas US data center campuses and moratoria by county, 2026Q4"
+    doi: "10.5281/zenodo.24913843"
+    authors:
+      - name: Wattlas
+# After minting the second Zenodo DOI, add: doi: "10.5281/zenodo.NNNNNNN" at top level.
